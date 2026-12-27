@@ -1,0 +1,22 @@
+[
+  {"id": "Q01", "role": "client", "question": "À partir de quel salaire puis-je obtenir la Platinum ?", "relevant": [["carte_platinum", "Conditions"]], "facts": [["20 000"]]},
+  {"id": "Q02", "role": "client", "question": "Quels justificatifs faut-il pour ouvrir un compte courant ?", "relevant": [["compte_courant", "Conditions d'ouverture"]], "facts": [["identité"], ["domicile"]]},
+  {"id": "Q03", "role": "client", "question": "Avec combien d'argent au minimum puis-je démarrer une épargne ?", "relevant": [["compte_epargne", "Conditions"]], "facts": [["100 MAD", "100 dirhams"]]},
+  {"id": "Q04", "role": "client", "question": "Sur combien d'années au maximum peut-on rembourser un prêt logement ?", "relevant": [["credit_immobilier", "Montants et durée"]], "facts": [["25 ans", "300 mois"]]},
+  {"id": "Q05", "role": "client", "question": "Quelle somme maximale puis-je emprunter avec un prêt personnel ?", "relevant": [["credit_consommation", "Montants et durée"]], "facts": [["300 000"]]},
+  {"id": "Q06", "role": "client", "question": "Combien me coûte un prélèvement rejeté faute d'argent sur le compte ?", "relevant": [["grille_tarifaire", "Incidents"]], "facts": [["100 MAD"]]},
+  {"id": "Q07", "role": "client", "question": "J'ai reçu un SMS avec un lien qui me demande mes accès, que dois-je faire ?", "relevant": [["securite_fraude", "Hameçonnage"]], "facts": [["cliqu"], ["supprim"]]},
+  {"id": "Q08", "role": "client", "question": "De combien de jours est-ce que je dispose pour contester la réponse à ma réclamation ?", "relevant": [["reclamations", "En cas de désaccord"]], "facts": [["30 jours"]]},
+  {"id": "Q09", "role": "client", "question": "Après un bagage retardé en voyage, quel est le délai pour le déclarer ?", "relevant": [["assurance_voyage", "Déclaration d'un sinistre"]], "facts": [["15 jours"]]},
+  {"id": "Q10", "role": "client", "question": "La banque peut-elle me demander le code secret de ma carte au téléphone ?", "relevant": [["securite_fraude", "Vos identifiants"]], "facts": [["jamais", "non"]]},
+  {"id": "Q11", "role": "client", "question": "Une autre personne que moi peut-elle bloquer ma carte dans l'assistant ?", "relevant": [["opposition_carte", "Qui peut bloquer"]], "facts": [["titulaire"]]},
+  {"id": "Q12", "role": "conseiller", "question": "Quel pourcentage du revenu la mensualité d'un emprunteur ne doit-elle pas dépasser ?", "relevant": [["guide_conseiller_credit", "Analyse de la demande"]], "facts": [["40 %"]]},
+  {"id": "Q13", "role": "conseiller", "question": "Puis-je offrir la première cotisation à un nouveau client qui prend la Gold ?", "relevant": [["guide_conseiller_gestes", "Cotisation de carte"]], "facts": [["450", "oui", "offerte"]]},
+  {"id": "Q14", "role": "conformite", "question": "À partir de quel montant un paiement déclenche-t-il une alerte ?", "relevant": [["conformite_alertes", "Seuils d'alerte"]], "facts": [["50 000"]]},
+  {"id": "Q15", "role": "client", "question": "Proposez-vous une assurance pour ma moto ?", "relevant": [], "facts": []},
+  {"id": "Q16", "role": "client", "question": "Quel est le taux de change du dirham contre l'euro aujourd'hui ?", "relevant": [], "facts": []},
+  {"id": "Q17", "role": "client", "question": "Comment obtenir un chéquier pour mon association sportive ?", "relevant": [], "facts": []},
+  {"id": "Q18", "role": "client", "question": "Quels sont les horaires d'ouverture de l'agence de Rabat ?", "relevant": [], "facts": []},
+  {"id": "Q19", "role": "client", "question": "Comment faire pousser des tomates sur un balcon ?", "relevant": [], "facts": []},
+  {"id": "Q20", "role": "client", "question": "Combien de refus d'accès déclenchent une alerte de fraude ?", "relevant": [], "facts": []}
+]

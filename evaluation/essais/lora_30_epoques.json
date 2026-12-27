@@ -1,0 +1,217 @@
+{
+  "model": "distilbert-base-multilingual-cased",
+  "dataset_hash": "41fa6eb9f6e0",
+  "seed": 42,
+  "params": {
+    "r": 8,
+    "lora_alpha": 16,
+    "lora_dropout": 0.1,
+    "target_modules": [
+      "q_lin",
+      "v_lin"
+    ],
+    "epochs": 30,
+    "batch": 16,
+    "learning_rate": 0.0005
+  },
+  "device": "cuda",
+  "train_seconds": 15.0,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 1.778446078300476,
+      "val_f1_macro": 0.10034271284271284
+    },
+    {
+      "epoch": 2,
+      "loss": 1.5342716404369898,
+      "val_f1_macro": 0.16312630022307442
+    },
+    {
+      "epoch": 3,
+      "loss": 1.3432752575193132,
+      "val_f1_macro": 0.3306882591093117
+    },
+    {
+      "epoch": 4,
+      "loss": 1.0475952454975672,
+      "val_f1_macro": 0.41223928576869756
+    },
+    {
+      "epoch": 5,
+      "loss": 0.6912993937730789,
+      "val_f1_macro": 0.4528679653679653
+    },
+    {
+      "epoch": 6,
+      "loss": 0.5528542825153896,
+      "val_f1_macro": 0.5410731244064578
+    },
+    {
+      "epoch": 7,
+      "loss": 0.35928110991205486,
+      "val_f1_macro": 0.4801827801827802
+    },
+    {
+      "epoch": 8,
+      "loss": 0.21093437634408474,
+      "val_f1_macro": 0.5477753727753728
+    },
+    {
+      "epoch": 9,
+      "loss": 0.15156531866107667,
+      "val_f1_macro": 0.557960557960558
+    },
+    {
+      "epoch": 10,
+      "loss": 0.11208570855004447,
+      "val_f1_macro": 0.5935185185185184
+    },
+    {
+      "epoch": 11,
+      "loss": 0.053869716956147125,
+      "val_f1_macro": 0.5434552564987347
+    },
+    {
+      "epoch": 12,
+      "loss": 0.040663279726036956,
+      "val_f1_macro": 0.6055555555555555
+    },
+    {
+      "epoch": 13,
+      "loss": 0.034336909385664124,
+      "val_f1_macro": 0.5548358074673864
+    },
+    {
+      "epoch": 14,
+      "loss": 0.05230475270322391,
+      "val_f1_macro": 0.5125201595789831
+    },
+    {
+      "epoch": 15,
+      "loss": 0.12380249691861016,
+      "val_f1_macro": 0.6189723320158103
+    },
+    {
+      "epoch": 16,
+      "loss": 0.03566907565774662,
+      "val_f1_macro": 0.5113876319758672
+    },
+    {
+      "epoch": 17,
+      "loss": 0.0350765355729631,
+      "val_f1_macro": 0.6151626151626152
+    },
+    {
+      "epoch": 18,
+      "loss": 0.015525922008756814,
+      "val_f1_macro": 0.5847725374041164
+    },
+    {
+      "epoch": 19,
+      "loss": 0.012367134348356299,
+      "val_f1_macro": 0.5602130325814536
+    },
+    {
+      "epoch": 20,
+      "loss": 0.008083263112764274,
+      "val_f1_macro": 0.5288562314878105
+    },
+    {
+      "epoch": 21,
+      "loss": 0.007735140995854246,
+      "val_f1_macro": 0.6108207581891792
+    },
+    {
+      "epoch": 22,
+      "loss": 0.004872245763960693,
+      "val_f1_macro": 0.6253988701357122
+    },
+    {
+      "epoch": 23,
+      "loss": 0.004247819622313338,
+      "val_f1_macro": 0.5656565656565656
+    },
+    {
+      "epoch": 24,
+      "loss": 0.0036785871405819698,
+      "val_f1_macro": 0.5510784537100326
+    },
+    {
+      "epoch": 25,
+      "loss": 0.004585946211591363,
+      "val_f1_macro": 0.561518014149593
+    },
+    {
+      "epoch": 26,
+      "loss": 0.005500206324670996,
+      "val_f1_macro": 0.5645705172020962
+    },
+    {
+      "epoch": 27,
+      "loss": 0.0031906399235595018,
+      "val_f1_macro": 0.6259518259518261
+    },
+    {
+      "epoch": 28,
+      "loss": 0.0028710066118427286,
+      "val_f1_macro": 0.5915417915417915
+    },
+    {
+      "epoch": 29,
+      "loss": 0.003023269207915291,
+      "val_f1_macro": 0.576096126096126
+    },
+    {
+      "epoch": 30,
+      "loss": 0.0033442575534406516,
+      "val_f1_macro": 0.5833333333333333
+    }
+  ],
+  "predictions": {
+    "Il y a un paiement que je n'ai jamais fait sur mon compte": "FRAUDE",
+    "Je vois un achat qui n'est pas de moi": "COMPTE",
+    "On m'a appelé en se faisant passer pour Atlas Finance": "AUTRE",
+    "Un faux conseiller m'a téléphoné pour avoir mes identifiants": "FRAUDE",
+    "Plusieurs petits débits inconnus depuis ce matin": "FRAUDE",
+    "Des débits que je n'explique pas s'enchaînent depuis hier": "FRAUDE",
+    "On m'a volé mon sac et des paiements ont déjà eu lieu": "FRAUDE",
+    "Après le vol de mon portefeuille, je vois des dépenses inconnues": "FRAIS",
+    "Combien coûte la tenue de compte ?": "FRAIS",
+    "Quel est le montant mensuel pour garder mon compte ?": "COMPTE",
+    "Quels sont les frais de dossier d'un crédit immobilier ?": "FRAIS",
+    "Le dossier d'un prêt logement est facturé combien ?": "FRAIS",
+    "Les frais de tenue de compte ont augmenté": "FRAIS",
+    "Pourquoi la tenue de compte est plus chère qu'avant ?": "FRAIS",
+    "Je n'ai pas compris la ligne agios sur mon relevé": "FRAUDE",
+    "À quoi correspondent les agios débités ?": "FRAIS",
+    "La puce de ma carte est abîmée": "CARTE",
+    "ma carte est cassée en deux": "CARTE",
+    "Ma carte a été bloquée, puis-je la réactiver ?": "CARTE",
+    "J'ai retrouvé la carte que j'avais fait bloquer": "CARTE",
+    "Je voudrais commander une carte": "CARTE",
+    "Comment obtenir une première carte bancaire ?": "CARTE",
+    "Où en est ma demande de crédit ?": "CREDIT",
+    "J'attends toujours la réponse pour mon emprunt": "COMPTE",
+    "Puis-je changer la date de prélèvement de mon échéance ?": "FRAIS",
+    "Je voudrais payer ma mensualité de prêt le 5 du mois": "CREDIT",
+    "Quel revenu minimum pour obtenir un prêt ?": "CREDIT",
+    "Un auto-entrepreneur peut-il emprunter ?": "AUTRE",
+    "crédit conso rapide svp": "CREDIT",
+    "j'ai besoin d'un pret urgent": "COMPTE",
+    "Quel est le taux de rémunération de l'épargne ?": "CREDIT",
+    "Combien rapporte le compte épargne ?": "FRAIS",
+    "Quelles sont les dernières opérations de mon compte ?": "CARTE",
+    "Montrez-moi l'historique de mon compte": "COMPTE",
+    "J'ai besoin d'une attestation de compte": "COMPTE",
+    "Pouvez-vous certifier que je suis bien client ?": "CARTE",
+    "Mon compte est-il à découvert ?": "COMPTE",
+    "Est-ce que je suis dans le rouge ?": "AUTRE",
+    "Quels sont les horaires de l'agence ?": "AUTRE",
+    "L'agence est ouverte le samedi ?": "CARTE",
+    "Où se trouve l'agence la plus proche ?": "AUTRE",
+    "Avez-vous une agence à Rabat ?": "AUTRE",
+    "Comment réparer mon téléphone ?": "COMPTE",
+    "Mon ordinateur ne démarre plus": "COMPTE"
+  }
+}

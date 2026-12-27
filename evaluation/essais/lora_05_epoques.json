@@ -1,0 +1,92 @@
+{
+  "model": "distilbert-base-multilingual-cased",
+  "dataset_hash": "41fa6eb9f6e0",
+  "seed": 42,
+  "params": {
+    "r": 8,
+    "lora_alpha": 16,
+    "lora_dropout": 0.1,
+    "target_modules": [
+      "q_lin",
+      "v_lin"
+    ],
+    "epochs": 5,
+    "batch": 16,
+    "learning_rate": 0.0005
+  },
+  "device": "cuda",
+  "train_seconds": 5.2,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 1.778446078300476,
+      "val_f1_macro": 0.10034271284271284
+    },
+    {
+      "epoch": 2,
+      "loss": 1.5342716404369898,
+      "val_f1_macro": 0.16312630022307442
+    },
+    {
+      "epoch": 3,
+      "loss": 1.3432752575193132,
+      "val_f1_macro": 0.3306882591093117
+    },
+    {
+      "epoch": 4,
+      "loss": 1.0475952454975672,
+      "val_f1_macro": 0.41223928576869756
+    },
+    {
+      "epoch": 5,
+      "loss": 0.6912993937730789,
+      "val_f1_macro": 0.4528679653679653
+    }
+  ],
+  "predictions": {
+    "Il y a un paiement que je n'ai jamais fait sur mon compte": "COMPTE",
+    "Je vois un achat qui n'est pas de moi": "COMPTE",
+    "On m'a appelé en se faisant passer pour Atlas Finance": "AUTRE",
+    "Un faux conseiller m'a téléphoné pour avoir mes identifiants": "COMPTE",
+    "Plusieurs petits débits inconnus depuis ce matin": "COMPTE",
+    "Des débits que je n'explique pas s'enchaînent depuis hier": "COMPTE",
+    "On m'a volé mon sac et des paiements ont déjà eu lieu": "COMPTE",
+    "Après le vol de mon portefeuille, je vois des dépenses inconnues": "CREDIT",
+    "Combien coûte la tenue de compte ?": "FRAIS",
+    "Quel est le montant mensuel pour garder mon compte ?": "COMPTE",
+    "Quels sont les frais de dossier d'un crédit immobilier ?": "FRAIS",
+    "Le dossier d'un prêt logement est facturé combien ?": "CREDIT",
+    "Les frais de tenue de compte ont augmenté": "FRAIS",
+    "Pourquoi la tenue de compte est plus chère qu'avant ?": "FRAIS",
+    "Je n'ai pas compris la ligne agios sur mon relevé": "COMPTE",
+    "À quoi correspondent les agios débités ?": "FRAIS",
+    "La puce de ma carte est abîmée": "CARTE",
+    "ma carte est cassée en deux": "CARTE",
+    "Ma carte a été bloquée, puis-je la réactiver ?": "CARTE",
+    "J'ai retrouvé la carte que j'avais fait bloquer": "CARTE",
+    "Je voudrais commander une carte": "CARTE",
+    "Comment obtenir une première carte bancaire ?": "CARTE",
+    "Où en est ma demande de crédit ?": "CREDIT",
+    "J'attends toujours la réponse pour mon emprunt": "COMPTE",
+    "Puis-je changer la date de prélèvement de mon échéance ?": "FRAIS",
+    "Je voudrais payer ma mensualité de prêt le 5 du mois": "CREDIT",
+    "Quel revenu minimum pour obtenir un prêt ?": "CREDIT",
+    "Un auto-entrepreneur peut-il emprunter ?": "COMPTE",
+    "crédit conso rapide svp": "CREDIT",
+    "j'ai besoin d'un pret urgent": "COMPTE",
+    "Quel est le taux de rémunération de l'épargne ?": "FRAIS",
+    "Combien rapporte le compte épargne ?": "FRAIS",
+    "Quelles sont les dernières opérations de mon compte ?": "FRAIS",
+    "Montrez-moi l'historique de mon compte": "COMPTE",
+    "J'ai besoin d'une attestation de compte": "COMPTE",
+    "Pouvez-vous certifier que je suis bien client ?": "COMPTE",
+    "Mon compte est-il à découvert ?": "COMPTE",
+    "Est-ce que je suis dans le rouge ?": "AUTRE",
+    "Quels sont les horaires de l'agence ?": "FRAIS",
+    "L'agence est ouverte le samedi ?": "FRAIS",
+    "Où se trouve l'agence la plus proche ?": "AUTRE",
+    "Avez-vous une agence à Rabat ?": "AUTRE",
+    "Comment réparer mon téléphone ?": "COMPTE",
+    "Mon ordinateur ne démarre plus": "COMPTE"
+  }
+}

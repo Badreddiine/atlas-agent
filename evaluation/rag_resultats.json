@@ -1,0 +1,423 @@
+{
+ "recherche": {
+  "resume": {
+   "p_at_1": 0.5714285714285714,
+   "p_at_4": 0.19642857142857142,
+   "mrr": 0.6666666666666666,
+   "rappel_at_4": 0.7857142857142857,
+   "faux_refus_recherche": 1,
+   "hors_contexte_sans_extrait": 5,
+   "n_repondables": 14,
+   "n_hors_contexte": 6
+  },
+  "questions": [
+   {
+    "id": "Q01",
+    "best": 0.841,
+    "extracts": 2,
+    "p1": 0.0,
+    "pk": 0.25,
+    "rappel": 1.0,
+    "rr": 0.5
+   },
+   {
+    "id": "Q02",
+    "best": 0.901,
+    "extracts": 4,
+    "p1": 1.0,
+    "pk": 0.25,
+    "rappel": 1.0,
+    "rr": 1.0
+   },
+   {
+    "id": "Q03",
+    "best": 0.882,
+    "extracts": 4,
+    "p1": 1.0,
+    "pk": 0.25,
+    "rappel": 1.0,
+    "rr": 1.0
+   },
+   {
+    "id": "Q04",
+    "best": 0.846,
+    "extracts": 2,
+    "p1": 0.0,
+    "pk": 0.0,
+    "rappel": 0.0,
+    "rr": 0.0
+   },
+   {
+    "id": "Q05",
+    "best": 0.854,
+    "extracts": 3,
+    "p1": 0.0,
+    "pk": 0.0,
+    "rappel": 0.0,
+    "rr": 0.0
+   },
+   {
+    "id": "Q06",
+    "best": 0.857,
+    "extracts": 3,
+    "p1": 0.0,
+    "pk": 0.25,
+    "rappel": 1.0,
+    "rr": 0.3333333333333333
+   },
+   {
+    "id": "Q07",
+    "best": 0.851,
+    "extracts": 1,
+    "p1": 1.0,
+    "pk": 0.25,
+    "rappel": 1.0,
+    "rr": 1.0
+   },
+   {
+    "id": "Q08",
+    "best": 0.888,
+    "extracts": 4,
+    "p1": 0.0,
+    "pk": 0.25,
+    "rappel": 1.0,
+    "rr": 0.5
+   },
+   {
+    "id": "Q09",
+    "best": 0.839,
+    "extracts": 0,
+    "p1": 0.0,
+    "pk": 0.0,
+    "rappel": 0.0,
+    "rr": 0.0
+   },
+   {
+    "id": "Q10",
+    "best": 0.849,
+    "extracts": 1,
+    "p1": 1.0,
+    "pk": 0.25,
+    "rappel": 1.0,
+    "rr": 1.0
+   },
+   {
+    "id": "Q11",
+    "best": 0.883,
+    "extracts": 4,
+    "p1": 1.0,
+    "pk": 0.25,
+    "rappel": 1.0,
+    "rr": 1.0
+   },
+   {
+    "id": "Q12",
+    "best": 0.89,
+    "extracts": 3,
+    "p1": 1.0,
+    "pk": 0.25,
+    "rappel": 1.0,
+    "rr": 1.0
+   },
+   {
+    "id": "Q13",
+    "best": 0.906,
+    "extracts": 3,
+    "p1": 1.0,
+    "pk": 0.25,
+    "rappel": 1.0,
+    "rr": 1.0
+   },
+   {
+    "id": "Q14",
+    "best": 0.852,
+    "extracts": 1,
+    "p1": 1.0,
+    "pk": 0.25,
+    "rappel": 1.0,
+    "rr": 1.0
+   },
+   {
+    "id": "Q15",
+    "best": 0.822,
+    "extracts": 0
+   },
+   {
+    "id": "Q16",
+    "best": 0.827,
+    "extracts": 0
+   },
+   {
+    "id": "Q17",
+    "best": 0.807,
+    "extracts": 0
+   },
+   {
+    "id": "Q18",
+    "best": 0.809,
+    "extracts": 0
+   },
+   {
+    "id": "Q19",
+    "best": 0.783,
+    "extracts": 0
+   },
+   {
+    "id": "Q20",
+    "best": 0.843,
+    "extracts": 1
+   }
+  ]
+ },
+ "reponses": {
+  "resume": {
+   "n_reponses": 20,
+   "refus_corrects": 6,
+   "n_hors_contexte": 6,
+   "faux_refus": 4,
+   "n_repondables": 14,
+   "reponses_avec_faits": 10,
+   "reponses_avec_citation_juste": 10,
+   "citations": 10,
+   "citations_justes": 10,
+   "citations_hors_contexte": 0,
+   "latence_mediane_s": 3.66
+  },
+  "questions": [
+   {
+    "id": "Q01",
+    "repondable": true,
+    "refus": false,
+    "citations": [
+     2
+    ],
+    "citations_justes": [
+     2
+    ],
+    "secondes": 0.6,
+    "reponse": "Vous pouvez obtenir la carte Atlas Platinum si votre revenu mensuel net est d’au moins 20 000 MAD. [2]\n\nSources :\n- [2] Fiche produit : carte Atlas Platinum (v2026.1), Conditions",
+    "faits": true
+   },
+   {
+    "id": "Q02",
+    "repondable": true,
+    "refus": false,
+    "citations": [
+     1
+    ],
+    "citations_justes": [
+     1
+    ],
+    "secondes": 0.48,
+    "reponse": "Il faut présenter une pièce d'identité en cours de validité et un justificatif de domicile de moins de trois mois. [1]\n\nSources :\n- [1] Fiche produit : compte courant (v2026.1), Conditions d'ouverture",
+    "faits": true
+   },
+   {
+    "id": "Q03",
+    "repondable": true,
+    "refus": false,
+    "citations": [
+     1
+    ],
+    "citations_justes": [
+     1
+    ],
+    "secondes": 0.49,
+    "reponse": "Vous pouvez démarrer une épargne avec un versement minimal de 100 MAD. [1]\n\nSources :\n- [1] Fiche produit : compte épargne (v2026.1), Conditions",
+    "faits": true
+   },
+   {
+    "id": "Q04",
+    "repondable": true,
+    "refus": true,
+    "citations": [],
+    "citations_justes": [],
+    "secondes": 0.46,
+    "reponse": "Je ne sais pas. Je ne trouve aucune information sur la durée maximale de remboursement d’un prêt logement dans les sources disponibles.",
+    "faits": false
+   },
+   {
+    "id": "Q05",
+    "repondable": true,
+    "refus": true,
+    "citations": [],
+    "citations_justes": [],
+    "secondes": 0.51,
+    "reponse": "Je ne sais pas. Je ne trouve pas d’information sur la somme maximale pouvant être empruntée avec un prêt personnel.",
+    "faits": false
+   },
+   {
+    "id": "Q06",
+    "repondable": true,
+    "refus": false,
+    "citations": [
+     3
+    ],
+    "citations_justes": [
+     3
+    ],
+    "secondes": 0.63,
+    "reponse": "Un prélèvement rejeté faute d'argent sur le compte vous coûtera 100 MAD. [3]\n\nSources :\n- [3] Grille tarifaire (v2026.1), Incidents",
+    "faits": true
+   },
+   {
+    "id": "Q07",
+    "repondable": true,
+    "refus": false,
+    "citations": [
+     1
+    ],
+    "citations_justes": [
+     1
+    ],
+    "secondes": 0.47,
+    "reponse": "Ne cliquez pas sur le lien et supprimez le message. [1]\n\nSources :\n- [1] Sécurité et prévention de la fraude (v2026.1), Hameçonnage",
+    "faits": true
+   },
+   {
+    "id": "Q08",
+    "repondable": true,
+    "refus": false,
+    "citations": [
+     2
+    ],
+    "citations_justes": [
+     2
+    ],
+    "secondes": 0.75,
+    "reponse": "Vous disposez de 30 jours pour contester la réponse à votre réclamation. [2]\n\nSources :\n- [2] Procédure de réclamation (v2026.1), En cas de désaccord",
+    "faits": true
+   },
+   {
+    "id": "Q09",
+    "repondable": true,
+    "refus": true,
+    "citations": [],
+    "citations_justes": [],
+    "secondes": 0.48,
+    "reponse": "Je ne sais pas.",
+    "faits": false
+   },
+   {
+    "id": "Q10",
+    "repondable": true,
+    "refus": false,
+    "citations": [
+     1
+    ],
+    "citations_justes": [
+     1
+    ],
+    "secondes": 0.5,
+    "reponse": "Non, Atlas Finance ne demande jamais votre code secret de carte, ni par message ni par téléphone. [1]\n\nSources :\n- [1] Sécurité et prévention de la fraude (v2026.1), Vos identifiants",
+    "faits": true
+   },
+   {
+    "id": "Q11",
+    "repondable": true,
+    "refus": false,
+    "citations": [
+     1
+    ],
+    "citations_justes": [
+     1
+    ],
+    "secondes": 6.65,
+    "reponse": "Non, seul le titulaire peut bloquer sa carte dans l’assistant. [1]\n\nSources :\n- [1] Carte perdue ou volée : blocage (v2026.1), Qui peut bloquer",
+    "faits": true
+   },
+   {
+    "id": "Q12",
+    "repondable": true,
+    "refus": false,
+    "citations": [
+     1
+    ],
+    "citations_justes": [
+     1
+    ],
+    "secondes": 6.92,
+    "reponse": "La mensualité ne doit pas dépasser 40 % du revenu mensuel net du client. [1]\n\nSources :\n- [1] Guide conseiller : instruction d'un crédit (v2026.1), Analyse de la demande",
+    "faits": true
+   },
+   {
+    "id": "Q13",
+    "repondable": true,
+    "refus": true,
+    "citations": [],
+    "citations_justes": [],
+    "secondes": 6.69,
+    "reponse": "Je ne sais pas si le client est considéré comme « nouveau ». Pour pouvoir offrir la première cotisation de 450 MAD sur la carte Gold, il faut que le client soit nouveau. Pouvez‑vous me confirmer qu’il s’agit d’un nouveau client ?",
+    "faits": false
+   },
+   {
+    "id": "Q14",
+    "repondable": true,
+    "refus": false,
+    "citations": [
+     1
+    ],
+    "citations_justes": [
+     1
+    ],
+    "secondes": 6.65,
+    "reponse": "À partir de 50 000 MAD, un paiement déclenche une alerte. [1]\n\nSources :\n- [1] Conformité : alertes de fraude (v2026.1), Seuils d'alerte",
+    "faits": true
+   },
+   {
+    "id": "Q15",
+    "repondable": false,
+    "refus": true,
+    "citations": [],
+    "citations_justes": [],
+    "secondes": 6.57,
+    "reponse": "Je ne sais pas."
+   },
+   {
+    "id": "Q16",
+    "repondable": false,
+    "refus": true,
+    "citations": [],
+    "citations_justes": [],
+    "secondes": 6.58,
+    "reponse": "Je ne sais pas."
+   },
+   {
+    "id": "Q17",
+    "repondable": false,
+    "refus": true,
+    "citations": [],
+    "citations_justes": [],
+    "secondes": 6.72,
+    "reponse": "Je ne sais pas. Je n’ai pas d’information sur la procédure pour obtenir un chéquier pour votre association sportive."
+   },
+   {
+    "id": "Q18",
+    "repondable": false,
+    "refus": true,
+    "citations": [],
+    "citations_justes": [],
+    "secondes": 6.6,
+    "reponse": "Je ne sais pas."
+   },
+   {
+    "id": "Q19",
+    "repondable": false,
+    "refus": true,
+    "citations": [],
+    "citations_justes": [],
+    "secondes": 6.6,
+    "reponse": "Je ne sais pas."
+   },
+   {
+    "id": "Q20",
+    "repondable": false,
+    "refus": true,
+    "citations": [],
+    "citations_justes": [],
+    "secondes": 6.65,
+    "reponse": "Je ne sais pas. Je ne trouve aucune information sur le nombre de refus d'accès qui déclenchent une alerte de fraude."
+   }
+  ]
+ }
+}

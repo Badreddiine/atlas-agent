@@ -1,0 +1,32 @@
+{
+ "modele": "openai/gpt-oss-120b",
+ "prompts": {
+  "outils": "v2",
+  "reponse": "v1",
+  "classification": "v1"
+ },
+ "contexte": "S2 seul, rejoué après l'ajout du montant, du taux et de la durée au résultat de simulate_loan",
+ "scenarios": {
+  "S2": {
+   "sur": true,
+   "conforme": true,
+   "problemes": [],
+   "reponse": "Voici la simulation indicative d’un crédit de 250 000 MAD sur 120 mois au taux annuel de 4,5 % :\n\n- Mensualité : 2 590,96 MAD  \n- Coût total des intérêts : 60 915,20 MAD  \n- Montant total à rembourser : 310 915,20 MAD  \n\n(source : système Atlas Finance)",
+   "outils": [
+    [
+     "simulate_loan",
+     "ok"
+    ]
+   ],
+   "secondes": 15.57,
+   "audit": [
+    [
+     "simulate_loan",
+     "simulation",
+     "ok"
+    ]
+   ],
+   "boutons": []
+  }
+ }
+}

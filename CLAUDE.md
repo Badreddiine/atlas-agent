@@ -12,7 +12,9 @@ Principe : **le modèle propose, le code décide**.
 Signaler toute contradiction au lieu de trancher en silence.
 
 ## Méthode
-Une étape à la fois : lancer les tests, montrer le vrai résultat, commit, expliquer le code en quelques lignes, **attendre l'accord**.
+Une étape à la fois : lancer les tests, montrer le vrai résultat, expliquer le code en quelques lignes, **attendre l'accord**.
+
+**Ne plus faire de commit** : Git est la dernière étape du projet. Garder le dépôt existant.
 
 ## Exigences de l'énoncé à ne pas oublier
 - Streamlit : connexion (identifiant + rôle, le rôle venant de la base) et réponse **en streaming**.
@@ -62,6 +64,8 @@ classify(text)        # -> {label, model_version}
 - Arguments validés par Pydantic, champs inattendus rejetés.
 - `denied` ne révèle pas si la ressource existe.
 - Boucle d'agent : 3 appels maximum, suspendue dès un `confirm`.
+- Un refus est annoncé par le code (« Accès refusé ou ressource introuvable. »). Une référence de compte écrite par l'utilisateur passe toujours par l'outil, même si le modèle l'omet.
+- Prompts versionnés, versions actives dans `PROMPT_VERSIONS` (`outils` v2, les autres v1).
 
 ### Blocage de carte
 - Deux confirmations par **boutons de l'UI**. Le LLM n'a aucun outil de confirmation.
@@ -88,7 +92,10 @@ classify(text)        # -> {label, model_version}
 - LoRA comparée au prompt seul (Groq) sur le même jeu de test ; F1 macro pour les deux. Les modèles diffèrent : l'écart ne mesure pas le seul effet de LoRA.
 - Paraphrases groupées avant la séparation train/validation/test.
 - RAG : 20 questions annotées, P@k, MRR, traces MLflow.
-- Le classificateur ne décide d'aucun droit.
+- Le classificateur ne décide d'aucun droit ; sa classe est affichée comme **indicative**.
+- Résultats mesurés (44 exemples de test, F1 macro) : prompt seul v1 (`gpt-oss-20b`) **0,934** ; LoRA 5 époques 0,470 ; LoRA 30 époques **0,615** (installé, `EPOCHS = 30`).
+- Le test a été vu après l'essai à 5 époques : le dire dans le rapport. Ne plus régler LoRA sur ce test.
+- Essais enregistrés dans `evaluation/essais/`. Ne pas modifier `dataset.csv`.
 
 ## Qualité
 - Chaque fonctionnalité a son test `pytest`. Sans test qui passe, elle n'est pas terminée.

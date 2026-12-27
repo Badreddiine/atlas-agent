@@ -72,7 +72,7 @@ CREATE TABLE action_confirmations (
 
 CREATE TABLE audit_logs (
     id             INTEGER PRIMARY KEY,
-    actor_id       INTEGER NOT NULL REFERENCES users(id),
+    actor_id       INTEGER REFERENCES users(id),  -- NULL : contexte de session invalide
     action         TEXT NOT NULL,
     masked_target  TEXT NOT NULL,
     decision       TEXT NOT NULL CHECK (decision IN ('ok', 'denied', 'confirm', 'error')),

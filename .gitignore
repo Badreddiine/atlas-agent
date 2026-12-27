@@ -7,3 +7,6 @@ mlruns/
 mlflow.db
 *.faiss
 models/
+evaluation/cache/
+classification/colab/*.zip
+*.zip

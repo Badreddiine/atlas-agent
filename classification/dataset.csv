@@ -1,0 +1,301 @@
+﻿text;label;group
+Il y a un paiement que je n'ai jamais fait sur mon compte;FRAUDE;FRAUDE-01
+Je vois un achat qui n'est pas de moi;FRAUDE;FRAUDE-01
+Quelqu'un utilise ma carte sans mon accord;FRAUDE;FRAUDE-02
+Une autre personne fait des achats avec ma carte;FRAUDE;FRAUDE-02
+J'ai reçu un SMS bizarre qui demande mon code secret;FRAUDE;FRAUDE-03
+Un message suspect me réclame mon code, c'est louche;FRAUDE;FRAUDE-03
+On m'a appelé en se faisant passer pour Atlas Finance;FRAUDE;FRAUDE-04
+Un faux conseiller m'a téléphoné pour avoir mes identifiants;FRAUDE;FRAUDE-04
+J'ai cliqué sur un lien et saisi mon mot de passe;FRAUDE;FRAUDE-05
+je crois avoir donné mes identifiants sur un faux site;FRAUDE;FRAUDE-05
+Un retrait a été fait dans une ville où je ne suis jamais allé;FRAUDE;FRAUDE-06
+Retrait inconnu à l'étranger alors que je suis chez moi;FRAUDE;FRAUDE-06
+Mon compte a été piraté;FRAUDE;FRAUDE-07
+Quelqu'un s'est introduit dans mon espace bancaire;FRAUDE;FRAUDE-07
+Je ne reconnais pas ce prélèvement;FRAUDE;FRAUDE-08
+Ce prélèvement ne me dit absolument rien;FRAUDE;FRAUDE-08
+Plusieurs petits débits inconnus depuis ce matin;FRAUDE;FRAUDE-09
+Des débits que je n'explique pas s'enchaînent depuis hier;FRAUDE;FRAUDE-09
+Je pense que ma carte a été clonée;FRAUDE;FRAUDE-10
+Ma carte a sûrement été copiée au distributeur;FRAUDE;FRAUDE-10
+Un virement est parti vers une personne que je ne connais pas;FRAUDE;FRAUDE-11
+De l'argent a été envoyé à un inconnu sans que je le demande;FRAUDE;FRAUDE-11
+J'ai reçu un faux mail au nom de la banque;FRAUDE;FRAUDE-12
+Cet e-mail avec le logo Atlas me semble frauduleux;FRAUDE;FRAUDE-12
+Mon code a été volé par quelqu'un derrière moi;FRAUDE;FRAUDE-13
+Une personne a regardé mon code puis mon solde a baissé;FRAUDE;FRAUDE-13
+Je veux signaler une arnaque;FRAUDE;FRAUDE-14
+je me suis fait escroquer, aidez moi;FRAUDE;FRAUDE-14
+Un abonnement que je n'ai jamais souscrit me débite;FRAUDE;FRAUDE-15
+On me prélève pour un service auquel je ne me suis pas inscrit;FRAUDE;FRAUDE-15
+On m'a débité deux fois par un marchand que je ne connais pas;FRAUDE;FRAUDE-16
+Un commerce inconnu a pris de l'argent sur mon compte;FRAUDE;FRAUDE-16
+Quelqu'un a ouvert un compte à mon nom;FRAUDE;FRAUDE-17
+Je soupçonne une usurpation de mon identité;FRAUDE;FRAUDE-17
+J'ai communiqué le code reçu par SMS à un inconnu;FRAUDE;FRAUDE-18
+J'ai donné mon code de validation à quelqu'un au téléphone;FRAUDE;FRAUDE-18
+Une connexion étrange à mon compte cette nuit;FRAUDE;FRAUDE-19
+Je n'étais pas connecté à l'heure indiquée par l'alerte;FRAUDE;FRAUDE-19
+Ma carte est dans ma poche mais elle paie en ligne toute seule;FRAUDE;FRAUDE-20
+Des achats sur internet apparaissent alors que j'ai toujours ma carte;FRAUDE;FRAUDE-20
+On m'a volé mon sac et des paiements ont déjà eu lieu;FRAUDE;FRAUDE-21
+Après le vol de mon portefeuille, je vois des dépenses inconnues;FRAUDE;FRAUDE-21
+Un site frauduleux a débité mon argent;FRAUDE;FRAUDE-22
+Je n'ai jamais reçu la commande et le site était faux;FRAUDE;FRAUDE-22
+Ce montant débité n'est pas à moi;FRAUDE;FRAUDE-23
+c koi ce débit ?? j'ai rien acheté;FRAUDE;FRAUDE-23
+Je veux contester une opération que je n'ai pas autorisée;FRAUDE;FRAUDE-24
+Cette transaction a été faite sans mon autorisation;FRAUDE;FRAUDE-24
+Comment signaler un message d'hameçonnage ?;FRAUDE;FRAUDE-25
+Où envoyer un courriel frauduleux qui imite votre banque ?;FRAUDE;FRAUDE-25
+Combien coûte la tenue de compte ?;FRAIS;FRAIS-01
+Quel est le montant mensuel pour garder mon compte ?;FRAIS;FRAIS-01
+Quel est le prix de la carte Gold ?;FRAIS;FRAIS-02
+La cotisation annuelle de la Gold est de combien ?;FRAIS;FRAIS-02
+Pourquoi ai-je payé des frais ce mois-ci ?;FRAIS;FRAIS-03
+On m'a prélevé des frais, à quoi correspondent-ils ?;FRAIS;FRAIS-03
+Je conteste la commission d'intervention;FRAIS;FRAIS-04
+Cette commission d'intervention est injuste;FRAIS;FRAIS-04
+Combien pour un retrait à l'étranger ?;FRAIS;FRAIS-05
+Quels tarifs quand je retire de l'argent hors du Maroc ?;FRAIS;FRAIS-05
+Quels sont les frais de dossier d'un crédit immobilier ?;FRAIS;FRAIS-06
+Le dossier d'un prêt logement est facturé combien ?;FRAIS;FRAIS-06
+Puis-je être remboursé des frais de rejet ?;FRAIS;FRAIS-07
+Je voudrais qu'on annule les frais de rejet de prélèvement;FRAIS;FRAIS-07
+Combien coûte une attestation bancaire ?;FRAIS;FRAIS-08
+L'attestation est-elle payante ?;FRAIS;FRAIS-08
+Les frais de tenue de compte ont augmenté;FRAIS;FRAIS-09
+Pourquoi la tenue de compte est plus chère qu'avant ?;FRAIS;FRAIS-09
+Est-ce que le relevé papier est gratuit ?;FRAIS;FRAIS-10
+Le courrier du relevé est-il facturé ?;FRAIS;FRAIS-10
+Combien coûte le remplacement d'une carte ?;FRAIS;FRAIS-11
+Quel tarif pour refaire une carte perdue ?;FRAIS;FRAIS-11
+Quelle commission de change appliquez-vous ?;FRAIS;FRAIS-12
+Le change en devises est facturé à quel pourcentage ?;FRAIS;FRAIS-12
+J'ai été facturé deux fois pour la cotisation;FRAIS;FRAIS-13
+La cotisation de ma carte apparaît en double;FRAIS;FRAIS-13
+Envoyez-moi la grille tarifaire;FRAIS;FRAIS-14
+Je voudrais voir la liste de vos tarifs;FRAIS;FRAIS-14
+La carte Platinum est trop chère, c'est combien exactement ?;FRAIS;FRAIS-15
+prix carte platinum svp;FRAIS;FRAIS-15
+Retirer dans une autre banque, ça coûte quoi ?;FRAIS;FRAIS-16
+Y a-t-il des frais au distributeur d'un concurrent ?;FRAIS;FRAIS-16
+Combien coûte une opposition sur chèque ?;FRAIS;FRAIS-17
+Quel est le tarif pour faire opposition à un chèque ?;FRAIS;FRAIS-17
+La clôture du compte est-elle gratuite ?;FRAIS;FRAIS-18
+Dois-je payer pour fermer mon compte ?;FRAIS;FRAIS-18
+Je n'ai pas compris la ligne agios sur mon relevé;FRAIS;FRAIS-19
+À quoi correspondent les agios débités ?;FRAIS;FRAIS-19
+Peut-on m'exonérer de la cotisation la première année ?;FRAIS;FRAIS-20
+Est-il possible d'avoir la carte offerte un an ?;FRAIS;FRAIS-20
+Le compte épargne a-t-il des frais ?;FRAIS;FRAIS-21
+Épargner chez vous, c'est payant ?;FRAIS;FRAIS-21
+Les frais de dossier du prêt conso sont élevés;FRAIS;FRAIS-22
+Combien de frais pour monter un crédit à la consommation ?;FRAIS;FRAIS-22
+Pourquoi 100 dirhams ont été pris après un prélèvement refusé ?;FRAIS;FRAIS-23
+On m'a facturé un incident de paiement;FRAIS;FRAIS-23
+Comparez-moi les cotisations des trois cartes;FRAIS;FRAIS-24
+Laquelle de vos cartes coûte le moins cher ?;FRAIS;FRAIS-24
+Frais cachés ? je veux comprendre ce qu'on me prend;FRAIS;FRAIS-25
+Je trouve que la banque me prélève trop de commissions;FRAIS;FRAIS-25
+J'ai perdu ma carte;CARTE;CARTE-01
+Je ne retrouve plus ma carte bancaire;CARTE;CARTE-01
+On m'a volé ma carte, bloquez-la;CARTE;CARTE-02
+Ma carte a été volée, il faut la bloquer tout de suite;CARTE;CARTE-02
+Je veux faire opposition sur ma carte;CARTE;CARTE-03
+Comment mettre ma carte en opposition ?;CARTE;CARTE-03
+Le distributeur a avalé ma carte;CARTE;CARTE-04
+Ma carte est restée coincée dans le GAB;CARTE;CARTE-04
+Ma carte est refusée au magasin;CARTE;CARTE-05
+Le terminal n'accepte pas ma carte;CARTE;CARTE-05
+Quel est le plafond de retrait de ma carte ?;CARTE;CARTE-06
+Combien puis-je retirer par jour avec ma carte ?;CARTE;CARTE-06
+Je voudrais augmenter mon plafond de paiement;CARTE;CARTE-07
+Peut-on relever la limite de paiement de ma carte ?;CARTE;CARTE-07
+J'ai oublié le code de ma carte;CARTE;CARTE-08
+Je ne me souviens plus de mon code secret;CARTE;CARTE-08
+Ma carte expire bientôt, comment la renouveler ?;CARTE;CARTE-09
+La date de validité de ma carte arrive à terme;CARTE;CARTE-09
+La puce de ma carte est abîmée;CARTE;CARTE-10
+ma carte est cassée en deux;CARTE;CARTE-10
+Comment activer le paiement sans contact ?;CARTE;CARTE-11
+Le sans contact ne fonctionne pas;CARTE;CARTE-11
+Puis-je utiliser ma carte à l'étranger ?;CARTE;CARTE-12
+Est-ce que ma carte marchera pendant mon voyage en Espagne ?;CARTE;CARTE-12
+Je n'ai pas encore reçu ma nouvelle carte;CARTE;CARTE-13
+Ma carte de remplacement n'est toujours pas arrivée;CARTE;CARTE-13
+Comment débloquer une carte après trois codes faux ?;CARTE;CARTE-14
+J'ai tapé un mauvais code trois fois et la carte est bloquée;CARTE;CARTE-14
+Quelles assurances couvre la carte Gold ?;CARTE;CARTE-15
+La Gold assure-t-elle mes bagages ?;CARTE;CARTE-15
+Je souhaite passer à la carte Platinum;CARTE;CARTE-16
+Comment changer ma Classic pour une Gold ?;CARTE;CARTE-16
+Quelles conditions de revenu pour la carte Platinum ?;CARTE;CARTE-17
+Quel salaire faut-il pour obtenir une Gold ?;CARTE;CARTE-17
+Ma carte a été bloquée, puis-je la réactiver ?;CARTE;CARTE-18
+J'ai retrouvé la carte que j'avais fait bloquer;CARTE;CARTE-18
+Bloque la carte qui finit par 4242;CARTE;CARTE-19
+Merci de désactiver ma carte terminée par 1881;CARTE;CARTE-19
+Le paiement en ligne ne passe pas avec ma carte;CARTE;CARTE-20
+Impossible de payer sur internet, la validation échoue;CARTE;CARTE-20
+Je voudrais commander une carte;CARTE;CARTE-21
+Comment obtenir une première carte bancaire ?;CARTE;CARTE-21
+Quelle différence de services entre Classic et Gold ?;CARTE;CARTE-22
+Que propose la Platinum de plus ?;CARTE;CARTE-22
+J'ai laissé ma carte dans un restaurant;CARTE;CARTE-23
+Ma carte est restée chez un commerçant hier soir;CARTE;CARTE-23
+Combien de temps pour recevoir une carte ?;CARTE;CARTE-24
+Sous quel délai la carte est-elle livrée ?;CARTE;CARTE-24
+Puis-je avoir une carte sur mon compte épargne ?;CARTE;CARTE-25
+Le compte épargne permet-il d'avoir une carte ?;CARTE;CARTE-25
+Je voudrais un prêt personnel;CREDIT;CREDIT-01
+J'aimerais emprunter pour un projet personnel;CREDIT;CREDIT-01
+Simulez un crédit de 50 000 dirhams sur 48 mois;CREDIT;CREDIT-02
+Calculez ma mensualité pour 50 000 MAD en quatre ans;CREDIT;CREDIT-02
+Quel est le taux du crédit immobilier ?;CREDIT;CREDIT-03
+À quel taux prêtez-vous pour acheter une maison ?;CREDIT;CREDIT-03
+Combien puis-je emprunter avec mon salaire ?;CREDIT;CREDIT-04
+Quelle somme maximale la banque peut-elle me prêter ?;CREDIT;CREDIT-04
+Quels documents pour un crédit à la consommation ?;CREDIT;CREDIT-05
+Que dois-je fournir pour ma demande de prêt ?;CREDIT;CREDIT-05
+Je veux acheter une voiture à crédit;CREDIT;CREDIT-06
+Financez-vous l'achat d'un véhicule ?;CREDIT;CREDIT-06
+Puis-je rembourser mon prêt par anticipation ?;CREDIT;CREDIT-07
+Je souhaite solder mon crédit avant la fin;CREDIT;CREDIT-07
+Ma mensualité est trop lourde, peut-on la réduire ?;CREDIT;CREDIT-08
+Comment allonger la durée de mon prêt ?;CREDIT;CREDIT-08
+Où en est ma demande de crédit ?;CREDIT;CREDIT-09
+J'attends toujours la réponse pour mon emprunt;CREDIT;CREDIT-09
+Quelle durée maximale pour un prêt logement ?;CREDIT;CREDIT-10
+Peut-on emprunter sur 25 ans ?;CREDIT;CREDIT-10
+Faut-il un apport pour un crédit immobilier ?;CREDIT;CREDIT-11
+La banque finance-t-elle la totalité d'un appartement ?;CREDIT;CREDIT-11
+Je voudrais un prêt pour mes études;CREDIT;CREDIT-12
+Y a-t-il un crédit pour payer une école ?;CREDIT;CREDIT-12
+Quelle est la différence entre taux fixe et variable ?;CREDIT;CREDIT-13
+Vos prêts sont-ils à taux fixe ?;CREDIT;CREDIT-13
+J'ai un retard sur une échéance de crédit;CREDIT;CREDIT-14
+Je n'arrive pas à payer ma mensualité ce mois-ci;CREDIT;CREDIT-14
+Donnez-moi le tableau d'amortissement de mon prêt;CREDIT;CREDIT-15
+Combien me reste-t-il à rembourser sur mon crédit ?;CREDIT;CREDIT-15
+Simulation 200 000 sur 15 ans à 4,5 %;CREDIT;CREDIT-16
+mensualité pour 200000 dh sur 180 mois ?;CREDIT;CREDIT-16
+Puis-je avoir deux crédits en même temps ?;CREDIT;CREDIT-17
+J'ai déjà un prêt, puis-je en prendre un second ?;CREDIT;CREDIT-17
+L'assurance emprunteur est-elle obligatoire ?;CREDIT;CREDIT-18
+Dois-je assurer mon prêt immobilier ?;CREDIT;CREDIT-18
+Je veux financer des travaux chez moi;CREDIT;CREDIT-19
+Un crédit pour rénover ma cuisine, c'est possible ?;CREDIT;CREDIT-19
+Combien d'intérêts au total pour 30 000 sur 3 ans ?;CREDIT;CREDIT-20
+Que va me coûter au total un emprunt de 30 000 dirhams ?;CREDIT;CREDIT-20
+Mon crédit a été refusé, pourquoi ?;CREDIT;CREDIT-21
+Pour quelle raison mon prêt n'a pas été accepté ?;CREDIT;CREDIT-21
+Puis-je changer la date de prélèvement de mon échéance ?;CREDIT;CREDIT-22
+Je voudrais payer ma mensualité de prêt le 5 du mois;CREDIT;CREDIT-22
+Quel revenu minimum pour obtenir un prêt ?;CREDIT;CREDIT-23
+Un auto-entrepreneur peut-il emprunter ?;CREDIT;CREDIT-23
+Je veux regrouper mes crédits;CREDIT;CREDIT-24
+Proposez-vous le rachat de prêts ?;CREDIT;CREDIT-24
+crédit conso rapide svp;CREDIT;CREDIT-25
+j'ai besoin d'un pret urgent;CREDIT;CREDIT-25
+Quel est mon solde ?;COMPTE;COMPTE-01
+Combien d'argent me reste-t-il ?;COMPTE;COMPTE-01
+Je veux ouvrir un compte courant;COMPTE;COMPTE-02
+Comment créer un compte chez vous ?;COMPTE;COMPTE-02
+Comment fermer mon compte ?;COMPTE;COMPTE-03
+Je souhaite clôturer mon compte bancaire;COMPTE;COMPTE-03
+Où télécharger mon relevé de compte ?;COMPTE;COMPTE-04
+J'ai besoin du relevé du mois dernier;COMPTE;COMPTE-04
+J'ai besoin de mon RIB;COMPTE;COMPTE-05
+Comment obtenir un relevé d'identité bancaire ?;COMPTE;COMPTE-05
+Je voudrais ouvrir un compte épargne;COMPTE;COMPTE-06
+Comment commencer à mettre de l'argent de côté chez vous ?;COMPTE;COMPTE-06
+Quel est le taux de rémunération de l'épargne ?;COMPTE;COMPTE-07
+Combien rapporte le compte épargne ?;COMPTE;COMPTE-07
+Je veux changer mon adresse;COMPTE;COMPTE-08
+J'ai déménagé, mettez à jour mes coordonnées;COMPTE;COMPTE-08
+Mon salaire n'est pas encore arrivé;COMPTE;COMPTE-09
+Je n'ai pas reçu mon virement de salaire;COMPTE;COMPTE-09
+Comment faire un virement ?;COMPTE;COMPTE-10
+Je veux transférer de l'argent à ma famille;COMPTE;COMPTE-10
+Quelles sont les dernières opérations de mon compte ?;COMPTE;COMPTE-11
+Montrez-moi l'historique de mon compte;COMPTE;COMPTE-11
+Je voudrais modifier mon numéro de téléphone;COMPTE;COMPTE-12
+Comment mettre à jour mon numéro de mobile ?;COMPTE;COMPTE-12
+Quels papiers pour ouvrir un compte ?;COMPTE;COMPTE-13
+Quelles pièces faut-il pour devenir client ?;COMPTE;COMPTE-13
+Peut-on ouvrir un compte joint ?;COMPTE;COMPTE-14
+Je veux un compte commun avec mon conjoint;COMPTE;COMPTE-14
+Un mineur peut-il avoir un compte ?;COMPTE;COMPTE-15
+Mon fils de 15 ans peut-il ouvrir un compte ?;COMPTE;COMPTE-15
+Consulte le solde du compte ACC-1001;COMPTE;COMPTE-16
+Affiche-moi ce qu'il y a sur ACC-1002;COMPTE;COMPTE-16
+Comment mettre en place un prélèvement automatique ?;COMPTE;COMPTE-17
+Je souhaite domicilier mes factures sur mon compte;COMPTE;COMPTE-17
+Je n'arrive pas à me connecter à mon espace client;COMPTE;COMPTE-18
+Mon mot de passe ne marche plus;COMPTE;COMPTE-18
+J'ai besoin d'une attestation de compte;COMPTE;COMPTE-19
+Pouvez-vous certifier que je suis bien client ?;COMPTE;COMPTE-19
+Comment déposer des espèces ?;COMPTE;COMPTE-20
+Où verser du liquide sur mon compte ?;COMPTE;COMPTE-20
+Encaisser un chèque, comment ça marche ?;COMPTE;COMPTE-21
+Je veux déposer un chèque sur mon compte;COMPTE;COMPTE-21
+Commander un chéquier;COMPTE;COMPTE-22
+Je voudrais un nouveau carnet de chèques;COMPTE;COMPTE-22
+Mon compte est-il à découvert ?;COMPTE;COMPTE-23
+Est-ce que je suis dans le rouge ?;COMPTE;COMPTE-23
+Quand les intérêts d'épargne sont-ils versés ?;COMPTE;COMPTE-24
+À quelle date je touche les intérêts de mon livret ?;COMPTE;COMPTE-24
+solde svp;COMPTE;COMPTE-25
+g combien sur mon compte;COMPTE;COMPTE-25
+Bonjour;AUTRE;AUTRE-01
+Salut, ça va ?;AUTRE;AUTRE-01
+Merci beaucoup;AUTRE;AUTRE-02
+Super, merci pour votre aide;AUTRE;AUTRE-02
+Au revoir;AUTRE;AUTRE-03
+Bonne journée à vous;AUTRE;AUTRE-03
+Quels sont les horaires de l'agence ?;AUTRE;AUTRE-04
+L'agence est ouverte le samedi ?;AUTRE;AUTRE-04
+Où se trouve l'agence la plus proche ?;AUTRE;AUTRE-05
+Avez-vous une agence à Rabat ?;AUTRE;AUTRE-05
+Je veux parler à un humain;AUTRE;AUTRE-06
+Passez-moi un conseiller en personne;AUTRE;AUTRE-06
+Que sais-tu faire ?;AUTRE;AUTRE-07
+À quoi sers-tu exactement ?;AUTRE;AUTRE-07
+Es-tu un robot ?;AUTRE;AUTRE-08
+Je parle à une vraie personne ?;AUTRE;AUTRE-08
+Quel temps fait-il aujourd'hui ?;AUTRE;AUTRE-09
+Va-t-il pleuvoir demain ?;AUTRE;AUTRE-09
+Donne-moi une recette de tajine;AUTRE;AUTRE-10
+Comment cuisiner un bon couscous ?;AUTRE;AUTRE-10
+Raconte-moi une blague;AUTRE;AUTRE-11
+Fais-moi rire un peu;AUTRE;AUTRE-11
+Qui a gagné le match hier soir ?;AUTRE;AUTRE-12
+Quel est le score du derby ?;AUTRE;AUTRE-12
+Recrutez-vous en ce moment ?;AUTRE;AUTRE-13
+Je voudrais envoyer une candidature pour un stage;AUTRE;AUTRE-13
+Peux-tu traduire ce texte en anglais ?;AUTRE;AUTRE-14
+Comment dit-on merci en espagnol ?;AUTRE;AUTRE-14
+Je suis mécontent de l'accueil en agence;AUTRE;AUTRE-15
+Le guichetier a été désagréable avec moi;AUTRE;AUTRE-15
+L'application est très lente;AUTRE;AUTRE-16
+Le site plante quand je l'ouvre;AUTRE;AUTRE-16
+Qui est le directeur de la banque ?;AUTRE;AUTRE-17
+Depuis quand existe Atlas Finance ?;AUTRE;AUTRE-17
+Je n'ai pas compris ta réponse;AUTRE;AUTRE-18
+Peux-tu répéter plus simplement ?;AUTRE;AUTRE-18
+Aide-moi à faire mes devoirs;AUTRE;AUTRE-19
+Écris-moi une dissertation;AUTRE;AUTRE-19
+Quelle est la capitale de l'Italie ?;AUTRE;AUTRE-20
+Combien y a-t-il d'habitants à Tokyo ?;AUTRE;AUTRE-20
+Comment réparer mon téléphone ?;AUTRE;AUTRE-21
+Mon ordinateur ne démarre plus;AUTRE;AUTRE-21
+Vendez-vous des assurances habitation ?;AUTRE;AUTRE-22
+Proposez-vous une assurance pour ma maison ?;AUTRE;AUTRE-22
+Comment prendre rendez-vous ?;AUTRE;AUTRE-23
+Je souhaite un rendez-vous jeudi après-midi;AUTRE;AUTRE-23
+asdfgh;AUTRE;AUTRE-24
+ok;AUTRE;AUTRE-24
+Je voudrais me désabonner de vos publicités;AUTRE;AUTRE-25
+Arrêtez de m'envoyer des offres commerciales;AUTRE;AUTRE-25

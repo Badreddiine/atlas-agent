@@ -2,6 +2,8 @@ import hashlib
 import hmac
 import secrets
 
+from database import db
+
 _N, _R, _P = 2**14, 8, 1
 
 
@@ -35,3 +37,12 @@ def authenticate(conn, login, password):
     if row is None or not valid:
         return None
     return {"user_id": row["id"], "role": row["role"], "session_id": secrets.token_urlsafe(24)}
+
+
+def sign_in(login, password, db_path=None):
+    """authenticate() avec sa propre connexion, pour l'interface."""
+    conn = db.connect(db_path or db.DB_PATH)
+    try:
+        return authenticate(conn, login, password)
+    finally:
+        conn.close()
