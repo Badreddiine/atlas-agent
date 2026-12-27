@@ -1,0 +1,21 @@
+# Secrets et environnement local
+**/.env
+**/.env.*
+.venv
+.git
+.agents
+.claude
+
+# Bases, traces et caches locaux
+**/*.db
+**/*.db-*
+mlruns
+evaluation/cache
+**/__pycache__
+.pytest_cache
+
+# Inutile à l'exécution (data/docs reste inclus)
+docs
+tests
+*.docx
+**/*.zip

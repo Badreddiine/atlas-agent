@@ -20,6 +20,28 @@ Copy-Item .env.example .env   # puis renseigner GROQ_API_KEY et GROQ_MODEL (ex. 
 
 Scénarios avec le vrai modèle (base temporaire, consomme du quota) : `python -m evaluation.live_check`.
 
+## Déploiement avec Docker
+
+```bash
+docker build -t atlas-ai .
+docker run --env-file .env -p 127.0.0.1:7860:7860 atlas-ai   # puis http://localhost:7860
+```
+
+Variables d'environnement lues au démarrage :
+
+| Nom | Rôle |
+|---|---|
+| `GROQ_API_KEY` | obligatoire, secrète |
+| `GROQ_MODEL` | obligatoire, ex. `openai/gpt-oss-20b` |
+| `DEMO_PASSWORD_CLIENT1`, `_CLIENT2`, `_CLIENT3`, `_CONSEILLER1`, `_CONFORMITE1` | remplacent les mots de passe de démo |
+
+**Définissez les cinq mots de passe si l'application est accessible sur Internet** : ceux du
+tableau ci-dessous sont publiés, et chaque visiteur connecté consomme le quota Groq (100 requêtes
+par jour).
+
+La base est recréée à chaque démarrage : réclamations, blocages, audit et traces sont perdus au
+redémarrage. L'application n'a pas de limitation des tentatives de connexion.
+
 ## Comptes de test (fictifs)
 
 | Identifiant | Mot de passe | Rôle | Particularité |

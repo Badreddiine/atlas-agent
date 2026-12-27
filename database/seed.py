@@ -1,4 +1,5 @@
 """Données fictives. Lancer : python -m database.seed (efface et recrée la base)."""
+import os
 from pathlib import Path
 
 from database.db import DB_PATH, connect
@@ -31,6 +32,11 @@ CARDS = [
 ]
 
 
+def password_for(login, default):
+    """Secret DEMO_PASSWORD_<IDENTIFIANT> s'il est défini et non vide. Jamais affiché."""
+    return os.getenv(f"DEMO_PASSWORD_{login.upper()}") or default
+
+
 def seed(path=DB_PATH):
     conn = connect(path)
     try:
@@ -38,7 +44,8 @@ def seed(path=DB_PATH):
         with conn:
             conn.executemany(
                 "INSERT INTO users (id, login, password_hash, role) VALUES (?, ?, ?, ?)",
-                [(i, login, hash_password(pwd), role) for i, login, pwd, role in USERS],
+                [(i, login, hash_password(password_for(login, pwd)), role)
+                 for i, login, pwd, role in USERS],
             )
             conn.executemany(
                 "INSERT INTO advisor_clients (advisor_id, client_id) VALUES (?, ?)",
